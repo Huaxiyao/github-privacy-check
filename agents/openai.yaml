@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub 发布隐私检查"
+  short_description: "在上传前检查发布文件、历史提交与安装包，报告隐私风险和遗漏"
+  default_prompt: "请用 $github-privacy-check 检查本次准备公开的文件、历史和附件，只读列出风险与未验证项。"
