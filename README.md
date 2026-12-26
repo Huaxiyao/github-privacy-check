@@ -1,5 +1,19 @@
 # GitHub Privacy Check
 
+<p align="center">
+  <a href="https://github.com/Huaxiyao/github-privacy-check/actions/workflows/ci.yml">
+    <img src="https://github.com/Huaxiyao/github-privacy-check/actions/workflows/ci.yml/badge.svg" alt="CI" />
+  </a>
+  <a href="https://github.com/Huaxiyao/github-privacy-check/releases/latest">
+    <img src="https://img.shields.io/github/v/release/Huaxiyao/github-privacy-check?label=Release" alt="Latest Release" />
+  </a>
+  <img src="https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white" alt="Python 3.10+" />
+  <img src="https://img.shields.io/badge/Dependencies-Zero-0F5C57" alt="Zero Dependencies" />
+  <a href="./LICENSE">
+    <img src="https://img.shields.io/badge/License-MIT-orange" alt="License: MIT" />
+  </a>
+</p>
+
 在公开仓库之前，先看清别人会拿到什么。这个中文 Skill 附带一个离线 Python 脚本，可以独立检查导出目录、ZIP 以及本地 Git 历史。它适合检查自己准备分享的项目。
 
 ## 快速体验
